@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+body {
+  background-color: #09090b;
+  color: white;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  /* Imagem de fundo sutil para dar clima gamer */
+  background-image: 
+    radial-gradient(circle at 15% 50%, rgba(185, 28, 28, 0.05), transparent 25%),
+    radial-gradient(circle at 85% 30%, rgba(185, 28, 28, 0.05), transparent 25%);
+}
+
+/* Custom Scrollbar for a premium look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b; 
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #dc2626; 
+}
